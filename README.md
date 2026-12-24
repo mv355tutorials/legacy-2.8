@@ -12,6 +12,8 @@ This is a modified version of blender that is based on 2.74 but is made to look,
 
 The point is to have a modern blender interface running on older computers that may not support the latest operating systems or opengl versions, or for people who don't have the latest technology and are struggling to run the official versions of blender.
 
+This version of blender was made to be tutorial-friendly, meaning that most tutorials for blender 2.8 - 3.6 should apply to this program as well.
+
 > **This is a pre-alpha.** It can crash, so save often and keep copies of your work.
 
 ## Interesting Features

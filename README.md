@@ -21,7 +21,7 @@ This version of blender was made to be tutorial-friendly, meaning that most tuto
 - **2.8 UI** - Has a UI that is easy to adapt to, closely mimics the Blender 2.8 UI
 - **Light OpenGL2.1 Renderer** - Good for retro 3d artstyles and fast performance.
 - **Potato Mode** - Allows you to turn down the resolution of the viewport renderer to speed up performance. Effective if you have extremely low end hardware.
-- **Blend Compatibility** - Can open .blend files up to v4.2. Expect spottier support for newer versions. Geometry Nodes are NOT supported. Use "Save As" or "CTRL + SHIFT + S" to keep your original file, because saving over it loses the features that v2.74 does not support.
+- **.blend Forwards Compatibility** - Can open .blend files up to v4.2. Expect spottier support for newer versions. Geometry Nodes are NOT supported. Use "Save As" or "CTRL + SHIFT + S" to keep your original file, because saving over it loses the features that v2.74 does not support.
 - **Collections** - Collections and the newer Outliner
 - **Modern Shaders** - Principled BSDF and other BSDF nodes. Native in Cycles and approximated in Blender Render
 - **Color Presets** Filmic and AgX colors

@@ -8,7 +8,7 @@ The look and workflow of Blender 2.8+, for the computer you already have. Runs o
 
 ![Screenshot](screenshot.png)
 
-This is a modified version of blender that is based on 2.74 but is made to look, feel, and work exactly like 2.8+.
+This is a modified version of blender that is based on 2.74 but is made to look, feel, and work the closest to 2.8+ versions as possible.
 The point is to have a modern blender interface running on older computers that may not support the latest operating systems or opengl versions, or for people who don't have the latest technology and are struggling to run the official versions of blender.
 
 > **This is a pre-alpha.** It can crash, so save often and keep copies of your work.

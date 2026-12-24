@@ -1,0 +1,25 @@
+LEGACY 2.8
+
+v0.6 PRE-ALPHA - first public version
+
+Everything here is compared with Blender 2.74.
+
+LOOK
+  Theme, icons, layout, workspace tabs, status bar and Preferences like 2.8+
+VIEWPORT
+  Move, Rotate and Scale gizmos, navigation gizmo, infinite grid, overlays and X-ray buttons
+  Solid (MatCap), Material Preview with 8 HDRIs, Rendered
+TOOLS
+  Toolbar with more options per button, Add Cube / Cone / Cylinder / Sphere by dragging
+  Tool settings bar, 3.6 shortcuts, left click select, merge and proportional editing menus
+UV EDITOR
+  Gizmos for Move, Rotate and Scale, 2.8+ selection, menus and shortcuts
+SCENE
+  Collections (up to 20 in a scene), new Outliner, search in Properties
+MATERIALS AND RENDERING
+  Principled BSDF in Cycles and in Blender Render, Filmic and AgX colors
+FILES
+  File browser with columns to sort by name, date and size
+  Opens files of Blender 2.79 to 4.x, with a list of what could not be converted
+OLD COMPUTERS
+  Windows XP support, potato mode for the viewport

@@ -1,0 +1,14 @@
+LEGACY 2.8
+
+Modified by Andrew's Tech Shenanigans.
+
+Based on Blender 2.74, Copyright (C) Blender Foundation and the Blender authors, GNU GPL. https://www.blender.org
+"Blender" is a trademark of the Blender Foundation. This is not an official Blender version.
+
+ALSO USED
+  Icons, theme colors and keymap of Blender 2.8 - 4.2       Blender Foundation and the Blender authors
+  HDRIs of the Material Preview                             Greg Zaal, HDRI Haven (CC0)
+  Filmic view transform                                     Troy James Sobotka
+  AgX view transform                                        Troy James Sobotka, Eary Chow
+  Zstandard (opens newer .blend files)                      Meta Platforms, Inc. (extern/zstd/LICENSE in the source)
+  Cycles and the other parts of Blender                     see 2.74/scripts/addons/cycles/license and copyright.txt

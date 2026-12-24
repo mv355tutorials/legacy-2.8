@@ -8,15 +8,15 @@ The look and workflow of Blender 2.8+, for the computer you already have. Runs o
 
 ![Screenshot](screenshot.png)
 
-Legacy 2.8 is a modified version of Blender 2.74. It is for people with older computers, who like the modern
-interface and don't need the newest features.
+This is a modified version of blender that is based on 2.74 but is made to look, feel, and work exactly like 2.8+.
+The point is to have a modern blender interface running on older computers that may not support the latest operating systems or opengl versions, or for people who don't have the latest technology and are struggling to run the official versions of blender.
 
 > **This is a pre-alpha.** It can crash, so save often and keep copies of your work.
 
 ## What you get
 
 - The modern layout: workspace tabs, toolbar, dark theme, icons and shortcuts
-- Move, rotate and scale gizmos, and a navigation gizmo
+- Navigation gizmos from 2.8
 - Collections and the newer Outliner
 - Principled BSDF in Cycles and in Blender Render
 - Material Preview with 8 built-in HDRIs
@@ -34,14 +34,23 @@ If your computer runs the current Blender well, use [the official one](https://w
 - Some right-click menus are still missing, for example in the node editor, the text editor and Pose Mode.
 - Material Preview can be slow on very old graphics cards. Solid shading is the fastest.
 
-## What it needs
+## Minimum System Requirements
 
 | | |
 |---|---|
-| Windows | XP SP3 or newer, 32-bit or 64-bit |
-| Processor | with SSE2 (Pentium 4, Athlon 64 or newer) |
-| Memory | 1 GB, better 2 GB or more |
-| Graphics | OpenGL, with the driver of the maker |
+| Windows | XP SP3, 32-bit |
+| Processor | with SSE2 (Pentium 4 HT @ 3.06 GHz, Athlon 64 3000+ @ 1.8 GHz) |
+| Memory | 1 GB |
+| Graphics | OpenGL 2.1, with the driver of the maker |
+
+## Recommended System Requirements
+
+| | |
+|---|---|
+| Windows | Vista SP2 or newer, 32-bit or 64-bit |
+| Processor | with SSE2 (Core 2 Duo, Phenom II X2 or newer) |
+| Memory | 2 GB or more |
+| Graphics | OpenGL 2.1+, with the driver of the maker |
 
 ## How to start
 

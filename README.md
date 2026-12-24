@@ -2,27 +2,28 @@
 
 # Legacy 2.8
 
-The look and workflow of Blender 2.8+, for the computer you already have. Runs on Windows XP and up.
+The look and workflow of Blender 2.8+ for unsupported hardware. Runs on Windows XP-11.
 
 **[Download v0.6 Pre-Alpha](../../releases)**
 
 ![Screenshot](screenshot.png)
 
 This is a modified version of blender that is based on 2.74 but is made to look, feel, and work the closest to 2.8+ versions as possible.
+
 The point is to have a modern blender interface running on older computers that may not support the latest operating systems or opengl versions, or for people who don't have the latest technology and are struggling to run the official versions of blender.
 
 > **This is a pre-alpha.** It can crash, so save often and keep copies of your work.
 
-## What you get
+## Interesting Features
 
-- The modern layout: workspace tabs, toolbar, dark theme, icons and shortcuts
-- Navigation gizmos from 2.8
-- Collections and the newer Outliner
-- Principled BSDF in Cycles and in Blender Render
-- Material Preview with 8 built-in HDRIs
-- Filmic and AgX colors
-- Opens files from Blender 2.79 to 4.x, and tells you what it could not convert
-- The Blender Game Engine and Blender Render are still here
+- **2.8 UI** - Has a UI that is easy to adapt to, closely mimics the Blender 2.8 UI
+- **Light OpenGL2.1 Renderer** - Good for retro 3d artstyles and fast performance.
+- **Potato Mode** - Allows you to turn down the resolution of the viewport renderer to speed up performance.
+- **Blend Compatibility** - Can open .blend files up to v4.2. Expect spottier support for newer versions. Geometry Nodes are NOT supported. Use "Save As" or "CTRL + SHIFT + S" to keep your original file, because saving over it loses the features that v2.74 does not support.
+- **Collections** - Collections and the newer Outliner
+- **Modern Shaders** - Principled BSDF and other BSDF nodes. Native in Cycles and approximated in Blender Render
+- **Color Presets** Filmic and AgX colors
+- **Original Features** - The Blender Game Engine and Blender Render are still here
 
 ## What is not here
 
@@ -33,6 +34,7 @@ If your computer runs the current Blender well, use [the official one](https://w
 
 - Some right-click menus are still missing, for example in the node editor, the text editor and Pose Mode.
 - Material Preview can be slow on very old graphics cards. Solid shading is the fastest.
+- Using the 8 built-in HDRIs in Material Preview are very buggy at the moment.
 
 ## Minimum System Requirements
 
@@ -41,7 +43,7 @@ If your computer runs the current Blender well, use [the official one](https://w
 | Windows | XP SP3, 32-bit |
 | Processor | with SSE2 (Pentium 4 HT @ 3.06 GHz, Athlon 64 3000+ @ 1.8 GHz) |
 | Memory | 1 GB |
-| Graphics | OpenGL 2.1, with the driver of the maker |
+| Graphics | OpenGL 1.4, with the driver of the maker |
 
 ## Recommended System Requirements
 

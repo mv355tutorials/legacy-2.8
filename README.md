@@ -4,7 +4,7 @@
 
 The look and workflow of Blender 2.8+ for unsupported hardware. Runs on Windows XP-11.
 
-**[Download v0.6 Pre-Alpha](../../releases)**
+**[Download Latest Version](../../releases)**
 
 ![Screenshot](screenshot.png)
 

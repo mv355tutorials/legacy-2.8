@@ -51,7 +51,7 @@ If your computer runs the current Blender well, use [the official one](https://w
 
 | | |
 |---|---|
-| Windows | Vista SP2 or newer, 32-bit or 64-bit |
+| Windows | 7 SP1 or newer, 32-bit or 64-bit |
 | Processor | with SSE2 (Core 2 Duo, Phenom II X2 or newer) |
 | Memory | 2 GB or more |
 | Graphics | OpenGL 2.1+, with the driver of the maker |
